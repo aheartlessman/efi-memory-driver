@@ -1,0 +1,5 @@
+[Defines]
+  DEC_SPECIFICATION       = 0x00010005
+  PACKAGE_NAME            = EfiMemoryDriver
+  PACKAGE_GUID            = 12345678-1234-1234-1234-123456789DEF
+  PACKAGE_VERSION         = 1.0
