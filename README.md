@@ -27,9 +27,9 @@ UEFI Runtime DXE-драйвер для чтения и записи физиче
 
 | Репозиторий | Описание |
 |---|---|
-| **efi-memory-driver** | UEFI драйвер (этот репо) |
-| **efi-loader** | UEFI загрузчик, устанавливает драйвер при старте |
-| **efi-client** | Windows клиент для взаимодействия с драйвером |
+| [**efi-memory-driver**](https://github.com/aheartlessman/efi-memory-driver) | UEFI драйвер (этот репо) |
+| [**efi-loader**](https://github.com/aheartlessman/efi-loader) | UEFI загрузчик, устанавливает драйвер при старте |
+| [**efi-client**](https://github.com/aheartlessman/efi-client) | Windows клиент для взаимодействия с драйвером |
 
 ## Требования
 
@@ -70,8 +70,8 @@ git submodule update --init
 ```bash
 # Клонировать этот репозиторий и efi-loader внутрь edk2/
 cd edk2
-git clone <efi-memory-driver-url> EfiMemoryDriver
-git clone <efi-loader-url> Loader
+git clone https://github.com/aheartlessman/efi-memory-driver.git EfiMemoryDriver
+git clone https://github.com/aheartlessman/efi-loader.git Loader
 ```
 
 ### 3. Сборка
